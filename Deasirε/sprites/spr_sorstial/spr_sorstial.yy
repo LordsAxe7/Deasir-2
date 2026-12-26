@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Characters",
-    "path":"folders/Sprites/Characters.yy",
+    "name":"ani_sorstial",
+    "path":"folders/Sprites/Characters/ani_sorstial.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

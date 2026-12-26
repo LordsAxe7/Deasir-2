@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Characters",
-    "path":"folders/Sprites/Characters.yy",
+    "name":"ani_gh2",
+    "path":"folders/Sprites/Characters/ani_gh2.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

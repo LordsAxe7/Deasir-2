@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Characters",
-    "path":"folders/Sprites/Characters.yy",
+    "name":"ani_lib_rar",
+    "path":"folders/Sprites/Characters/ani_lib_rar.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
