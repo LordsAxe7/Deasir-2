@@ -1,0 +1,1809 @@
+{
+ "meta": {
+  "name": "Pixel Platformer Haunted Castle Tileset",
+  "tile_size": 16,
+  "image": "spritesheet.png",
+  "count": 259
+ },
+ "frames": {
+  "brick_tl": {
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_top": {
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_tr": {
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_left": {
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_center": {
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_right": {
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_bl": {
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_bottom": {
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_br": {
+   "x": 128,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_plat_left": {
+   "x": 144,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "brick_plat_mid": {
+   "x": 160,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "brick_plat_right": {
+   "x": 176,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "brick_fill_b": {
+   "x": 192,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_block": {
+   "x": 208,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_tl": {
+   "x": 224,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_top": {
+   "x": 240,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_tr": {
+   "x": 256,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_left": {
+   "x": 272,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_center": {
+   "x": 288,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_right": {
+   "x": 304,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_bl": {
+   "x": 320,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_bottom": {
+   "x": 336,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_br": {
+   "x": 352,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_plat_left": {
+   "x": 368,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "crypt_plat_mid": {
+   "x": 384,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "crypt_plat_right": {
+   "x": 400,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "crypt_fill_b": {
+   "x": 416,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "crypt_block": {
+   "x": 432,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_tl": {
+   "x": 448,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_top": {
+   "x": 464,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_tr": {
+   "x": 480,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_left": {
+   "x": 0,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "moving_platform"
+  },
+  "wood_center": {
+   "x": 0,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_right": {
+   "x": 32,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "moving_platform"
+  },
+  "wood_bl": {
+   "x": 32,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_bottom": {
+   "x": 48,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_br": {
+   "x": 64,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_plat_left": {
+   "x": 80,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "wood_plat_mid": {
+   "x": 96,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "wood_plat_right": {
+   "x": 112,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "wood_fill_b": {
+   "x": 128,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "wood_block": {
+   "x": 144,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_tl": {
+   "x": 160,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_top": {
+   "x": 176,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_tr": {
+   "x": 192,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_left": {
+   "x": 208,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_center": {
+   "x": 224,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_right": {
+   "x": 240,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_bl": {
+   "x": 256,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_bottom": {
+   "x": 272,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_br": {
+   "x": 288,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_plat_left": {
+   "x": 304,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "grave_plat_mid": {
+   "x": 320,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "grave_plat_right": {
+   "x": 336,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "grave_fill_b": {
+   "x": 352,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "grave_block": {
+   "x": 368,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_tl": {
+   "x": 384,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_top": {
+   "x": 400,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_tr": {
+   "x": 416,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_left": {
+   "x": 432,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_center": {
+   "x": 448,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_right": {
+   "x": 464,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_bl": {
+   "x": 480,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_bottom": {
+   "x": 496,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_br": {
+   "x": 0,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_plat_left": {
+   "x": 16,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "cursed_plat_mid": {
+   "x": 32,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "cursed_plat_right": {
+   "x": 48,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "platforms"
+  },
+  "cursed_fill_b": {
+   "x": 64,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "cursed_block": {
+   "x": 80,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "terrain"
+  },
+  "brick_wall": {
+   "x": 96,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "background"
+  },
+  "crypt_wall": {
+   "x": 112,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "background"
+  },
+  "wood_wall": {
+   "x": 128,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "background"
+  },
+  "night_sky": {
+   "x": 144,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "background"
+  },
+  "blood_top_a": {
+   "x": 160,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "blood_top_b": {
+   "x": 176,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "blood_fill": {
+   "x": 192,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "slime_top_a": {
+   "x": 208,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "slime_top_b": {
+   "x": 224,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "slime_fill": {
+   "x": 240,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "ecto_top_a": {
+   "x": 256,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "ecto_top_b": {
+   "x": 272,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "ecto_fill": {
+   "x": 288,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "liquid"
+  },
+  "window_arch": {
+   "x": 304,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "window_stained": {
+   "x": 320,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "window_moon": {
+   "x": 336,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "window_slit": {
+   "x": 352,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "door_wood": {
+   "x": 368,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "door_arch": {
+   "x": 384,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "portcullis": {
+   "x": 400,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "iron_gate": {
+   "x": 416,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "pillar_top": {
+   "x": 432,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "pillar_mid": {
+   "x": 448,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "pillar_base": {
+   "x": 464,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "arch_left": {
+   "x": 480,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "arch_right": {
+   "x": 496,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "battlement": {
+   "x": 0,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "battlement_gap": {
+   "x": 16,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "turret_roof": {
+   "x": 32,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "roof_slope_l": {
+   "x": 48,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "roof_slope_r": {
+   "x": 64,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "stairs_l": {
+   "x": 80,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "stairs_r": {
+   "x": 96,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "gargoyle": {
+   "x": 112,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "statue_knight": {
+   "x": 128,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "suit_armor": {
+   "x": 144,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "banner_red": {
+   "x": 160,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "banner_purple": {
+   "x": 176,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "banner_torn": {
+   "x": 192,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "chain": {
+   "x": 208,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "chain_shackle": {
+   "x": 224,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "architecture"
+  },
+  "candelabra": {
+   "x": 240,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "candelabra_b": {
+   "x": 256,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "candle_short": {
+   "x": 272,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "candle_melted": {
+   "x": 288,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "chandelier": {
+   "x": 304,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "torch_wall_a": {
+   "x": 320,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "torch_wall_b": {
+   "x": 336,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "torch_ghost_a": {
+   "x": 352,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "torch_ghost_b": {
+   "x": 368,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "brazier": {
+   "x": 384,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "fireplace": {
+   "x": 400,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "bookshelf": {
+   "x": 416,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "bookshelf_cobweb": {
+   "x": 432,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "table_long": {
+   "x": 448,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "table_feast": {
+   "x": 464,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "chair_throne": {
+   "x": 480,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "chair_wood": {
+   "x": 496,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "mirror_cracked": {
+   "x": 0,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "portrait_ghost": {
+   "x": 16,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "portrait_noble": {
+   "x": 32,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "rug_edge": {
+   "x": 48,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "cauldron": {
+   "x": 64,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "potion_green": {
+   "x": 80,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "potion_purple": {
+   "x": 96,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "potion_red": {
+   "x": 112,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "crystal_ball": {
+   "x": 128,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "spellbook": {
+   "x": 144,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "scroll": {
+   "x": 160,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "hourglass": {
+   "x": 176,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "decor"
+  },
+  "tombstone_round": {
+   "x": 192,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "tombstone_cross": {
+   "x": 208,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "tombstone_slab": {
+   "x": 224,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "tombstone_broken": {
+   "x": 240,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "tombstone_mossy": {
+   "x": 256,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "grave_mound": {
+   "x": 272,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "open_grave": {
+   "x": 288,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "coffin_closed": {
+   "x": 304,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "coffin_open": {
+   "x": 320,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "sarcophagus": {
+   "x": 336,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "iron_fence": {
+   "x": 352,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "dead_tree": {
+   "x": 368,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "dead_tree_top": {
+   "x": 384,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "dead_bush": {
+   "x": 400,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "pumpkin": {
+   "x": 416,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "jackolantern_a": {
+   "x": 432,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "jackolantern_b": {
+   "x": 448,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "skull_pile": {
+   "x": 464,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "skeleton_hand": {
+   "x": 480,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "cobweb_corner_l": {
+   "x": 496,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "cobweb_corner_r": {
+   "x": 0,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "cobweb_hang": {
+   "x": 16,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "raven": {
+   "x": 32,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "fog_puff": {
+   "x": 48,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "moon_full": {
+   "x": 64,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "moon_crescent": {
+   "x": 80,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "star_a": {
+   "x": 96,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "cloud_dark": {
+   "x": 112,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "bat_hang": {
+   "x": 128,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "graveyard"
+  },
+  "spikes_up": {
+   "x": 144,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "spikes_down": {
+   "x": 160,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "spikes_left": {
+   "x": 176,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "spikes_right": {
+   "x": 192,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "spikes_bloody": {
+   "x": 208,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "saw_a": {
+   "x": 224,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "saw_b": {
+   "x": 240,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "axe_pendulum": {
+   "x": 256,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "fire_jet_off": {
+   "x": 272,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "fire_jet_on": {
+   "x": 288,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "dart_wall": {
+   "x": 304,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "bear_trap_open": {
+   "x": 320,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "bear_trap_shut": {
+   "x": 336,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "poison_cloud": {
+   "x": 352,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "cursed_flame": {
+   "x": 368,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "ghost_chains": {
+   "x": 384,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "cursed_skull": {
+   "x": 400,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "hazards"
+  },
+  "crate": {
+   "x": 416,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "barrel": {
+   "x": 432,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "chest_closed": {
+   "x": 448,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "chest_open": {
+   "x": 464,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "chest_cursed": {
+   "x": 480,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "sack": {
+   "x": 496,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "sign_warning": {
+   "x": 0,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "sign_skull": {
+   "x": 16,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "lantern_hang": {
+   "x": 32,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "lantern_ghost": {
+   "x": 48,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "key_iron": {
+   "x": 64,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "rope_coil": {
+   "x": 80,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "ladder": {
+   "x": 96,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "rope_hang": {
+   "x": 112,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "drawbridge_l": {
+   "x": 128,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "drawbridge_r": {
+   "x": 144,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "wooden_plank": {
+   "x": 160,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "rubble": {
+   "x": 176,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "broken_wall": {
+   "x": 192,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "well": {
+   "x": 208,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "statue_angel": {
+   "x": 224,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "props"
+  },
+  "spring_idle": {
+   "x": 240,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "spring_extended": {
+   "x": 256,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "lever_off": {
+   "x": 272,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "lever_on": {
+   "x": 288,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "button_up": {
+   "x": 304,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "button_pressed": {
+   "x": 320,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "checkpoint_off": {
+   "x": 336,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "checkpoint_on": {
+   "x": 352,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "crumbling_block": {
+   "x": 368,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "key_door": {
+   "x": 384,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "magic_door": {
+   "x": 400,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "portal_ghost": {
+   "x": 416,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "coffin_door": {
+   "x": 432,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "pressure_plate": {
+   "x": 448,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "gadgets"
+  },
+  "stone_left": {
+   "x": 464,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "moving_platform"
+  },
+  "stone_mid": {
+   "x": 480,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "moving_platform"
+  },
+  "stone_right": {
+   "x": 496,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "moving_platform"
+  },
+  "wood_mid": {
+   "x": 16,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "moving_platform"
+  },
+  "coin_spin_0": {
+   "x": 48,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "coin_spin_1": {
+   "x": 64,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "coin_spin_2": {
+   "x": 80,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "coin_spin_3": {
+   "x": 96,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "gem_green": {
+   "x": 112,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "gem_red": {
+   "x": 128,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "gem_purple": {
+   "x": 144,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "heart": {
+   "x": 160,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "soul_orb": {
+   "x": 176,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "holy_cross": {
+   "x": 192,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "garlic": {
+   "x": 208,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "silver_dagger": {
+   "x": 224,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "magic_key": {
+   "x": 240,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "collectibles"
+  },
+  "ghost_a": {
+   "x": 256,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "ghost_b": {
+   "x": 272,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "ghost_angry": {
+   "x": 288,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "skeleton_a": {
+   "x": 304,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "skeleton_b": {
+   "x": 320,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "skeleton_knight": {
+   "x": 336,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "bat_a": {
+   "x": 352,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "bat_b": {
+   "x": 368,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "zombie_a": {
+   "x": 384,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "zombie_b": {
+   "x": 400,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "pumpkin_head": {
+   "x": 416,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "vampire": {
+   "x": 432,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "witch": {
+   "x": 448,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "spider": {
+   "x": 464,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "slime_green": {
+   "x": 480,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "slime_purple": {
+   "x": 496,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "gargoyle_flying": {
+   "x": 0,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "reaper": {
+   "x": 16,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  },
+  "mummy": {
+   "x": 32,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "enemies"
+  }
+ }
+}
