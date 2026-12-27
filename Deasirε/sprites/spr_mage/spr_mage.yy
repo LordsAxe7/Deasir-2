@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"ani_mage",
-    "path":"folders/Sprites/Characters/ani_mage.yy",
+    "name":"aspr_mage",
+    "path":"folders/Sprites/Characters/aspr_mage.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

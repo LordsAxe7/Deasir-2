@@ -8,7 +8,7 @@
     "TileSerialiseData":[],
   },
   "name":"ts_gh1",
-  "out_columns":22,
+  "out_columns":2,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"spr_gh1",
-    "path":"sprites/spr_gh1/spr_gh1.yy",
+    "name":"ani13",
+    "path":"sprites/ani13/ani13.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{
@@ -34,5 +34,5 @@
   "tileWidth":32,
   "tilexoff":0,
   "tileyoff":0,
-  "tile_count":494,
+  "tile_count":4,
 }

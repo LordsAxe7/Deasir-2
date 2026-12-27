@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"ani_skelly",
-    "path":"folders/Sprites/Characters/ani_skelly.yy",
+    "name":"aspr_skelly",
+    "path":"folders/Sprites/Characters/aspr_skelly.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

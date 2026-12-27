@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"spr_assas1",
-    "path":"sprites/spr_assas1/spr_assas1.yy",
+    "name":"ani01",
+    "path":"sprites/ani01/ani01.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{
